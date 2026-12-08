@@ -1,0 +1,20 @@
+{
+  "name": "exdata",
+  "package": "exdata",
+  "version": "1.0.0",
+  "title": "مكتبة exdata — مكتبة exdata للغة APL للغة APL",
+  "description": "مكتبة exdata للغة APL. كلمات عربية للغة APL تلف حزمة exdata.",
+  "entry": "exdata_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "exdata"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "exdata"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-exdata"
+}
